@@ -9,7 +9,7 @@ Data Party 1 is a family game, where 2 to 4 players can participate, the point i
 
 Links:
 
-Diagram-[Diagram](https://github.com/lazhero/DataStructuresFirstProyect/wiki/Class-diagrams)
+*Diagram-[Diagram](https://github.com/lazhero/DataStructuresFirstProyect/wiki/Class-diagrams)
 
 Description of data structures-[Description of data structures developed.](https://github.com/lazhero/DataStructuresFirstProyect/wiki/Description-of-data-structures-developed.) 
 
@@ -17,7 +17,7 @@ Descriptions of algorithms- [Descriptions of algorithms](https://github.com/lazh
 
 Problem description-[Problem description](https://github.com/lazhero/DataStructuresFirstProyect/wiki/Problem-description)
 
-Bugs-[Bugs](https://github.com/lazhero/DataStructuresFirstProyect/wiki/Problems-found-in-the-form-of-bugs)
+Bugs-[Bugs](https://github.com/lazhero/DataStructuresFirstProyect/wiki/Problems-found-in-the-form-of-bugs)*
 
 
 
