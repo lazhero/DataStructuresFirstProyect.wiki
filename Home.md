@@ -8,6 +8,7 @@ Authors:
 Data Party 1 is a family game, where 2 to 4 players can participate, the point is to traverse a game board collecting as many coins as possible to buy stars, wins the player who has the highest number of Stars purchased and the highest number of coins (giving priority to the stars).
 
 Links:
+
 Diagram-[Diagram](https://github.com/lazhero/DataStructuresFirstProyect/wiki/Class-diagrams)
 
 Description of data structures-[Description of data structures developed.](https://github.com/lazhero/DataStructuresFirstProyect/wiki/Description-of-data-structures-developed.) 
