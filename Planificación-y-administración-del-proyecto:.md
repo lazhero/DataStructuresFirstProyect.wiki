@@ -1,1 +1,0 @@
-Planificación y administración del proyecto:
