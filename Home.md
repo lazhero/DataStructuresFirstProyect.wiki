@@ -1,6 +1,6 @@
 Welcome to the DataStructuresFirstProyect wiki!
 
-*Authors: *
+Authors: 
 *, Miguel Mesén Molina*
 *, Gabriel Solano Coronado*
 *, Luis Andrey Zuñiga Hernández*
