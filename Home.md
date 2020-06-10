@@ -5,7 +5,7 @@ Authors:
 *, Gabriel Solano Coronado*
 *, Luis Andrey Zuñiga Hernández*
 
-Data Party 1 is a family game, where 2 to 4 players can participate, the point is to traverse a game board collecting as many coins as possible to buy stars, wins the player who has the highest number of Stars purchased and the highest number of coins (giving priority to the stars).
+_Data Party 1 is a family game, where 2 to 4 players can participate, the point is to traverse a game board collecting as many coins as possible to buy stars, wins the player who has the highest number of Stars purchased and the highest number of coins (giving priority to the stars)._
 
 Links:
 
