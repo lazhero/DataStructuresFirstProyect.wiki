@@ -1,1 +1,1 @@
-Problems found in the form of bugs
+![](https://github.com/lazhero/DataStructuresFirstProyect/blob/master/DatosPartyFinal(intellij).png?raw=true)
