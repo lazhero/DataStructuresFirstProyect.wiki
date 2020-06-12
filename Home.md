@@ -1,11 +1,11 @@
 ![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
 # ALGORITMOS Y ESTRUCTURAS DE DATOS 1
-## Inginería en Computadores
-## Primer Proyecto Programado, I semestre 2020
+## Computer Engineering
+## First project, I semester 2020
 **Profesor: Isaac Ramírez Herrera**
 
-**Estudiantes:**
+**Students:**
 
 **Miguel Mesén Molina / 2019227371**
 
