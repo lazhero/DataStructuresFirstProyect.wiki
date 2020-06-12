@@ -1,5 +1,4 @@
-Problem description.
+# Brief Description
 
-Data party is a video game for several people, this game is developed in java, the game consists of a board with different phases, which have different events, for example teleportate, change places, lose and win coins, among others, the purpose of the game is to get coins to buy stars, whoever has more stars wins!
+Datos party is a virtual board game for the family, you can play it in couples or up to 4 players. The idea is to collect all the coins you can and buy stars, these coins can be earned via duels against other players. The winner will be the player with most stars and coins (stars are more valuable than coins).
 
-As students with little experience in the field of teamwork, the subject of communication is difficult, as you are not used to it to work with several people, as it is necessary to be in constant contact, either to integrate solutions, or simply to divide the work. The implementation of Jira software is strictly necessary, and there is little knowledge of it, so you should investigate to be able to use it correctly and efficiently. In addition it is necessary to design diagrams, to be able to have the design of the project is necessary previous knowledge about UML and being a fairly extensive project, it is necessary to investigate in order to complete it. In general the problem is the little experience the team has.
