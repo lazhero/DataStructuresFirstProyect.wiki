@@ -9,8 +9,10 @@ This method is the one in charge of connecting all the methods needed to initial
 
 ## PathGenerator (class)
 ### generateCircle
+This method generates a n-length  board using the square class
 
 ### generatePhase1
+This method creates a "u" using squares
 
 ***
 
