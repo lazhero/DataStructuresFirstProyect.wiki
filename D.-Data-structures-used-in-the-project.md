@@ -1,12 +1,3 @@
-## Matrix
-A matrix can be thought of as a two-dimensional array or an array of arrays.
-
-The matrix was implemented in minigames as tilemaps.
-
-![](https://i.pinimg.com/originals/d1/bc/c3/d1bcc31daa4d09ca488af753b2c32dd8.jpg)
-
-***
-
 ## Linked Lists
 Linked lists are data structures where each element (node) is a separate object and no necessarily adjacent in memory. The linked lists used in "Datos party" contain T type objects, that way these were generics. These nodes contain a data field reference to another node. This is how the nodes are linked. 
 
@@ -27,5 +18,16 @@ A circular list is implemented in the board's logic to travel across every squar
 
 ***
 
+## Matrix
+A matrix can be thought of as a two-dimensional array or an array of arrays.
+
+The matrix was implemented in minigames as tilemaps.
+
+![](https://i.pinimg.com/originals/d1/bc/c3/d1bcc31daa4d09ca488af753b2c32dd8.jpg)
+
+***
+
 ## Stack
-A stack is an abstract data type that serves as a collection of elements, with two principal operations: pop and push. **Pop** which removes the element on the top of the stack.
+A stack is an abstract data type that serves as a collection of elements, with two principal operations: pop and push. **Pop** which removes the element on the top of the stack, **push** add a new element on the top of the stack. Additionally, a **peek** operation may give access to the top without modifying the stack.
+
+![](https://cdn.iconscout.com/icon/free/png-256/stack-overflow-2-569317.png)
