@@ -1,1 +1,25 @@
- 
+# Creation of the board
+For the creation of the board, there were various methods involved in the process.
+
+## Board (class)
+### startBoard
+This method is the one in charge of connecting all the methods needed to initialize the board, such as creating the content and the visuals and calling the game manager.
+
+***
+
+## PathGenerator (class)
+### generateCircle
+
+### generatePhase1
+
+***
+
+## GameManager (class)
+### GameManager
+Generates a double round linked list and sets it as the result of **generateCircle** method.
+
+***
+
+# Dice
+Two random numbers between 1 and 6 are generated and added up.
+###
