@@ -4,9 +4,11 @@
 
 * 1. Tic tac toe had a bug that crashed the game when there was a draw.
 
-* 1. Square class wasn't working correctly, the squares created weren't coming out with their correct variables.
+* 1. The square class wasn't working correctly, the squares created weren't coming out with their correct variables.
 
 * 1. Diamond hunter game has a bug where it can't be summoned more than once.
 
 * 1. Random number game had a bug due to the misuse of **static**.
+
+* 1. Dice class stop changing sprites and only display the final image.
 
