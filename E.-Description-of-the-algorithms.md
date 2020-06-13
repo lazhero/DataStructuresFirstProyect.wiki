@@ -33,6 +33,6 @@ This event activates the event information window, and after hitting the ok butt
 ###
 
 ***
-## AfterEvent
+## AfterEvent(class)
 This class shows the information, after a duel, who wins, who loses and what will happen to the players.
 ###
