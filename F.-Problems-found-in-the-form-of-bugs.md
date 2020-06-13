@@ -1,4 +1,4 @@
-All of the bugs can be found in the Jira project, but here we will mention the most important ones.
+### All of the bugs can be found in the Jira project, but here we will mention the most important ones.
 
 * 1. The circular path generator had a bug where you couldn't add numbers lesser than 5 due to a rounding error.
 
