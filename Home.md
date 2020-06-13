@@ -11,5 +11,5 @@
 
 **Gabriel Solano Coronado / 2019033687**
 
-**Andrey Zuñiga Hernández / 2019065476**
+**Luis Andrey Zuñiga Hernández / 2019065476**
 
