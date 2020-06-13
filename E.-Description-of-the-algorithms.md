@@ -26,6 +26,13 @@ Generates a double round linked list and sets it as the result of **generateCirc
 Two random numbers between 1 and 6 are generated and added up.
 ###
 
+***
+
 ## YellowSquare (class)
 This event activates the event information window, and after hitting the ok button, activates the chosen event
+###
+
+***
+##AfterEvent
+This class shows the information, after a duel, who wins, who loses and what will happen to the players.
 ###
