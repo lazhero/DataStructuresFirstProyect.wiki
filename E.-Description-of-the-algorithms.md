@@ -9,27 +9,29 @@ This method is the one in charge of connecting all the methods needed to initial
 
 ## PathGenerator (class)
 ### generateCircle
-This method generates a n-length  board using the square class
+This method generates an n-length  board using the square class
 
 ### generatePhase1
 This method creates a "u" using squares
 
-Los metodos inician con una posicion ir utilizado generadores de coordenadas, que modifican una de las coordenadas X Y, dependiendo de que generador estamos utilizando. 
-Para formar el circulo se utiliza CoorR, CoorD, CoordL,CoordU.
-En el caso de GeneratePhase debe utilizarse los generadores en orden diferente dependiendo en que cara del tablero se encuentra,por ejemplo para la cara izquierda se utilizan CoordR,CoorD,CoordL 
+The methods start with a position being generated with different coordinates, these modify the x and y coordinates depending on which generator is being used.
+
+To create the circle we used CoorR, CoorD, CoordL,CoordU.
+
+In GeneratePhase it was needed to use the generators in a different way, it depends on which side of the board you're standing on, for example for the left face it's needed to use CoordR,CoorD,CoordL.
 
 ***
 
 ## GameManager (class)
 ### GameManager
 StarTurn
-Mueve al jugador N espacios, si N> 0 avanza hacia delante, si N<0 retrocede. Utiliza una variable para determinar que jugador mover, por su parte cada numero de jugador tiene asociado un nodo de la lista, al avanzar va obteniendo el siguiente nodo.
+It moves the player N spaces, if N>0 is true it moves the player forward, if N<0 it goes backward. It uses a variable to know which player it needs to move, on the other hand, each player number has an associated node from the list, as it progresses it obtains the next node.
 
 Teleport()
-Obtiene una random la posicion random en el tablero, y ubica al jugador 
+It obtains a random position on the board and moves the player there.
 
 Exchange()
-Intercambia la posicion de dos jugadores, intercambiando los nodos asociado a cada uni y redibujandolo
+Exchanges the position of two players, it exchanges the nodes associated to each player and re draws them.
 
 ***
 
@@ -45,5 +47,5 @@ This event activates the event information window, and after hitting the ok butt
 
 ***
 ## AfterEvent(class)
-This class shows the information, after a duel, who wins, who loses and what will happen to the players.
+This class shows the information, after a duel, who wins, who loses, and what will happen to the players.
 ###
